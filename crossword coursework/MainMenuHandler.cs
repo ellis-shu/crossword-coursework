@@ -398,6 +398,10 @@ namespace crossword_coursework
                         bool win = toPlay.grid.playCrossword(toPlay, user);
                         if (win)
                         {
+                            MenuFoundations.FullClear();
+                            Console.SetCursorPosition((int)((Console.WindowWidth - "You completed the crossword!".Length) / 2), Console.WindowHeight / 2);
+                            Console.WriteLine("You completed the crossword!");
+                            Thread.Sleep(1000);
                             user.completedCrosswords += 1;
                             AccountDetails.saveUserData(user);
                         }

@@ -410,7 +410,7 @@ namespace crossword_coursework
                                         else
                                             letterRow += i;
 
-                                        if (nodes[letterRow][letterColumn].userInput != nodes[letterRow][letterColumn].nodeKey)
+                                        if (char.ToUpper(nodes[letterRow][letterColumn].userInput) != char.ToUpper(nodes[letterRow][letterColumn].nodeKey))
                                         {
                                             gotUnknownNode = true;
                                             nextPointInWord = i;
@@ -436,7 +436,7 @@ namespace crossword_coursework
                                     NodeClass randomNode = this.nodes[randomRow][randomColumn];
                                     if (randomNode.partOfWord)
                                     {
-                                        randomNode.userInput = randomNode.nodeKey;
+                                        randomNode.userInput = char.ToUpper(randomNode.nodeKey);
                                     }
                                 }
                                 else
@@ -446,7 +446,7 @@ namespace crossword_coursework
                                     NodeClass randomNode = this.nodes[randomRow][randomColumn];
                                     if (randomNode.partOfWord)
                                     {
-                                        randomNode.userInput = randomNode.nodeKey;
+                                        randomNode.userInput = char.ToUpper(randomNode.nodeKey);
                                     }
                                 }
                             }
@@ -461,7 +461,7 @@ namespace crossword_coursework
                             {
                                 for (int j = 0; j < this.columns; j++)
                                 {
-                                    if (this.nodes[i][j].userInput != this.nodes[i][j].nodeKey)
+                                    if (char.ToUpper(this.nodes[i][j].userInput) != char.ToUpper(this.nodes[i][j].nodeKey))
                                     {
                                         allCorrect = false;
                                     }
