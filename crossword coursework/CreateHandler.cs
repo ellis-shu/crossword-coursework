@@ -49,7 +49,6 @@ namespace crossword_coursework
                 MenuFoundations invalidSelection = new MenuFoundations("Invalid Selection!", 9, 0);
                 string crosswordsDirectory = Path.Combine(
                     Directory.GetCurrentDirectory(),
-                    "Data",
                     "Crosswords"
                 );
 
@@ -162,7 +161,7 @@ namespace crossword_coursework
                         case ConsoleKey.Escape:
                             this.grid.selectedNode.selected = false;
                             string filePath = Path.Combine(
-                            Directory.GetCurrentDirectory(), "Data", "Crosswords", $"{this.Name}.Json");
+                            Directory.GetCurrentDirectory(), "Crosswords", $"{this.Name}.Json");
 
                             if (!File.Exists(filePath))
                             {
